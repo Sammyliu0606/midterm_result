@@ -1,6 +1,6 @@
 candidate,governor,party,write_in,early_voting,election_day,mail_in,provisional,votes,pct_sbe,pct,last_refreshed,precincts_reported,precincts_total
-Wes Moore and Aruna Miller,Wes Moore,Democratic,False,403895,618083,381175,72317,1475470,65.35,65.35,11/25/2026 08:24:18 PM,1979,1979
-Dan Cox and Rob Krop,Dan Cox,Republican,False,173867,410392,84060,15608,683927,30.29,30.29,11/25/2026 08:24:18 PM,1979,1979
-Andy Ellis and Owen Silverman Andrews,Andy Ellis,Green,False,9674,25724,10714,2631,48743,2.16,2.16,11/25/2026 08:24:18 PM,1979,1979
-Cathy White and Cathy Permut,Cathy White,Working Class Party,False,10212,23647,7607,2342,43808,1.94,1.94,11/25/2026 08:24:18 PM,1979,1979
-Other Write-Ins,Other Write-Ins,,True,1341,2933,1473,222,5969,0.26,0.26,11/25/2026 08:24:18 PM,1979,1979
+Wes Moore and Aruna Miller,Wes Moore,Democratic,False,403895,618100,381175,74711,1477881,65.38,65.38,11/29/2026 11:38:40 AM,1979,1979
+Dan Cox and Rob Krop,Dan Cox,Republican,False,173867,410395,84060,15734,684056,30.26,30.26,11/29/2026 11:38:40 AM,1979,1979
+Andy Ellis and Owen Silverman Andrews,Andy Ellis,Green,False,9674,25724,10714,2714,48826,2.16,2.16,11/29/2026 11:38:40 AM,1979,1979
+Cathy White and Cathy Permut,Cathy White,Working Class Party,False,10212,23647,7607,2397,43863,1.94,1.94,11/29/2026 11:38:40 AM,1979,1979
+Other Write-Ins,Other Write-Ins,,True,1341,2933,1473,232,5979,0.26,0.26,11/29/2026 11:38:40 AM,1979,1979
